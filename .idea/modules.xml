@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/GuiadoSem6/GuiadoSem6.iml" filepath="$PROJECT_DIR$/GuiadoSem6/GuiadoSem6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GuiadoSem7/GuiadoSem7.iml" filepath="$PROJECT_DIR$/GuiadoSem7/GuiadoSem7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GuiadoSem8/GuiadoSem8.iml" filepath="$PROJECT_DIR$/GuiadoSem8/GuiadoSem8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/PROGRESO 2 - EX.iml" filepath="$PROJECT_DIR$/.idea/PROGRESO 2 - EX.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 6 - 1/Sem 6 - 1.iml" filepath="$PROJECT_DIR$/Sem 6 - 1/Sem 6 - 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 6 - 2/Sem 6 - 2.iml" filepath="$PROJECT_DIR$/Sem 6 - 2/Sem 6 - 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 6 - 3/Sem 6 - 3.iml" filepath="$PROJECT_DIR$/Sem 6 - 3/Sem 6 - 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 7  - 1/Sem 7  - 1.iml" filepath="$PROJECT_DIR$/Sem 7  - 1/Sem 7  - 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 7  - 2/Sem 7  - 2.iml" filepath="$PROJECT_DIR$/Sem 7  - 2/Sem 7  - 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 7  - 3/Sem 7  - 3.iml" filepath="$PROJECT_DIR$/Sem 7  - 3/Sem 7  - 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 8  - 1/Sem 8  - 1.iml" filepath="$PROJECT_DIR$/Sem 8  - 1/Sem 8  - 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 8  - 2/Sem 8  - 2.iml" filepath="$PROJECT_DIR$/Sem 8  - 2/Sem 8  - 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Sem 8  - 3/Sem 8  - 3.iml" filepath="$PROJECT_DIR$/Sem 8  - 3/Sem 8  - 3.iml" />
+    </modules>
+  </component>
+</project>
